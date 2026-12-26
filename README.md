@@ -85,7 +85,7 @@ Use this if your username is taken, even after trying fake characters.
 2. If the name is taken, insert the invisible character instead of spaces.
 3. Keep trying different combinations.
 
-If the long line is taken, try deleting some characters and replacing them with this character.
+If the long line is taken, try deleting some characters and replacing them with Invisible SQUIGGLE Characters.
 
 > **NOTE:** The character may not appear highlighted when selected, even if you copied it successfully.
 
