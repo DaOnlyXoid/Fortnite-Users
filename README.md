@@ -59,19 +59,8 @@ Use this if your username is taken, even after trying fake characters.
 
 **IMPORTANT:** Do not place this character at the very beginning or end of your username.
 
-### Invisible SQUIGGLE Character
 
-Use this character if you want to connect your Fortnite account to Discord.
-
-```text
-ٴ
-```
-
-> **NOTE:** This character is only invisible on PC. It will NOT be invisible in Fortnite itself.
-
----
-
-## Invisible Name
+## Invisible Character
 
 Want an invisible Fortnite username?
 
