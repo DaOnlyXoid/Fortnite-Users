@@ -146,8 +146,7 @@ Add a smiley face to your username.
 - Some Unicode characters may display differently depending on your device.
 
 ---
-
-Join Xoid's City for stuff!!
+# Join Xoid's City for more cool stuff!!
 ``
 https://discord.gg/Xoid
 https://dsc.gg/xoid
