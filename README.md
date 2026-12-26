@@ -121,7 +121,7 @@ If the long line is taken, try deleting some characters and replacing them with 
 **Combinations:**
 
 ```text
-שًٍٍٍٍٍٍٍٍٍّשًٍٍٍٍٍٍٍٍٍّשًٍٍٍٍٍٍٍٍٍّ 
+שًٍٍٍٍٍٍٍٍٍّשًٍٍٍٍٍٍٍٍٍّשًٍٍٍٍٍٍٍٍٍّ
 ⓜⓜⓜשًٍٍٍٍٍٍٍٍٍّⓝⓝⓝ
 ⓢשًٍٍٍٍٍٍٍٍٍٍٍّⓡⓕⓕ
 ```
