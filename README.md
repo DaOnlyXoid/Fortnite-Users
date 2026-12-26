@@ -147,4 +147,9 @@ Add a smiley face to your username.
 
 ---
 
-**Enjoy creating your unique Fortnite username!**
+Join Xoid's City for stuff!!
+``
+https://discord.gg/Xoid
+https://dsc.gg/xoid
+https://dsc.gg/xoids-city
+``
