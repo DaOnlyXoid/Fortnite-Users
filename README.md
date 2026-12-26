@@ -120,8 +120,6 @@ If the long line is taken, try deleting some characters and replacing them with 
 
 ## Exclamation Mark
 
-Use this special character anywhere in your username.
-
 ```text
 ǃ
 ```
@@ -129,8 +127,6 @@ Use this special character anywhere in your username.
 ---
 
 ## Smiley Face
-
-Add a smiley face to your username.
 
 ```text
 ツ
