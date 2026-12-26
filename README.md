@@ -46,9 +46,6 @@ Use these special Unicode characters to customize your Fortnite username.
 
 Experiment with different combinations and positions to create unique usernames.
 
----
-
-
 ### Invisible SQUIGGLE Character
 
 Use this if your username is taken, even after trying fake characters.
@@ -60,9 +57,8 @@ Use this if your username is taken, even after trying fake characters.
 **IMPORTANT:** Do not place this character at the very beginning or end of your username.
 
 
-## Invisible Character
+## Invisible SQUIGGLE Character 2
 
-Want an invisible Fortnite username?
 
 **Copy:**
 
@@ -70,19 +66,14 @@ Want an invisible Fortnite username?
 ﾠﱞﱞﾠﾠﱞﱞﾠﾠﱞﱞﾠﾠ
 ```
 
-**Tutorial:**
-
 1. Copy the invisible name above.
 2. If the name is taken, remove one symbol at a time.
 3. Try different combinations until you find one that works.
 
 > ⚠️ **WARNING:** Deleting certain spaces may ruin the name. Always test your username in Fortnite text chat to make sure it is still invisible.
 
----
-
 ## Longest Name
 
-Want to make your Fortnite username as long as possible?
 
 **Copy:**
 
@@ -90,25 +81,13 @@ Want to make your Fortnite username as long as possible?
 ﵯﵯﵯﵯﵯﵯﵯﵯﵯﵯﵯﵯﵯﵯﵯ
 ```
 
-**Tutorial:**
-
 1. Copy the characters above.
-2. If the name is taken, insert the invisible character `ﱞ` instead of spaces.
+2. If the name is taken, insert the invisible character instead of spaces.
 3. Keep trying different combinations.
-   
-### Extra Length Character
-
-You can also use this character to create a long and wide-looking name.
-
-```text
-ً
-```
 
 If the long line is taken, try deleting some characters and replacing them with this character.
 
 > **NOTE:** The character may not appear highlighted when selected, even if you copied it successfully.
-
----
 
 ## Cross Username
 
