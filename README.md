@@ -54,8 +54,9 @@ Use this if your username is taken, even after trying fake characters.
 ﱞ
 ```
 
-**IMPORTANT:** Do not place this character at the very beginning or end of your username.
-
+> ⚠️ **WARNING:** Do not place this character at the very beginning or end of your username.
+> ⚠️ **WARNING:** Deleting certain spaces may ruin the name. Always test your username in Fortnite text chat to make sure it is still invisible.
+> ⚠️ **WARNING:**  The character may not appear highlighted when selected, even if you copied it successfully.
 
 ## Invisible SQUIGGLE Character 2
 
@@ -71,9 +72,9 @@ Use this if your username is taken, even after trying fake characters.
 3. Try different combinations until you find one that works.
 
 > ⚠️ **WARNING:** Deleting certain spaces may ruin the name. Always test your username in Fortnite text chat to make sure it is still invisible.
+> ⚠️ **WARNING:** Do not place this character at the very beginning or end of your username.
 
 ## Longest Name
-
 
 **Copy:**
 
@@ -87,7 +88,6 @@ Use this if your username is taken, even after trying fake characters.
 
 If the long line is taken, try deleting some characters and replacing them with Invisible SQUIGGLE Characters.
 
-> **NOTE:** The character may not appear highlighted when selected, even if you copied it successfully.
 
 ## Cross Username
 
