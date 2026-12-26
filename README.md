@@ -118,6 +118,15 @@ If the long line is taken, try deleting some characters and replacing them with 
 ⓢשًٍٍٍٍٍٍٍٍٍٍٍّⓡ
 ```
 
+**Combinations:**
+
+```text
+שًٍٍٍٍٍٍٍٍٍّשًٍٍٍٍٍٍٍٍٍّשًٍٍٍٍٍٍٍٍٍّ 
+ⓜⓜⓜשًٍٍٍٍٍٍٍٍٍّⓝⓝⓝ
+ⓢשًٍٍٍٍٍٍٍٍٍٍٍّⓡⓕⓕ
+```
+
+
 ## Exclamation Mark
 
 ```text
